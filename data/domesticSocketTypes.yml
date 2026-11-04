@@ -12,6 +12,11 @@
 #    It is necessary when several incompatible sockets had been grouped under
 #    one letter in TR 60083 such as it is the case in Italy, see e.g.
 #    https://electricsarchive.eu/plugs/plugs_ita 
+#    It is also necessary when the socket types are not properly covered by 
+#    IEC TR 60083, such is the case for socket types standardized by the 
+#    US National Electrical Manufacturers Association (NEMA) and are in use
+#    in a few other countries as well, see
+#    https://en.wikipedia.org/wiki/NEMA_connector
 #
 # 3. In countries where either no one standard exists for plug types or where
 #    several plug types are official used (under the same letter designation),
