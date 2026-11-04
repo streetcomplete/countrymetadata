@@ -1,14 +1,23 @@
 # Socket types found in homes, shops, etc.
 #
-# In some countries it is quite messy because they don't have an official
-# standard. According to research (mostly from worldstandards.eu, see below),
-# the use of universal sockets is quite wide-spread in such regions.
+# The data in this file follows the following nomenclature, which deviates from
+# the de-facto tagging in OpenStreetMap by usage numbers, because the latter
+# usage just grew organically.
 #
-# Most sockets can be neatly categorized with the letter designations for
-# generally compatible types of plugs maintained by the International
-# Electrotechnical Commission (IEC). However, some types, such as type L and J,
-# contain several plugs which are incompatible to each other. In this case,
-# we rather use the national standard names.
+# 1. Use the letter designations for sockets as described in the International
+#    Electrotechnical Commission's (IEC) TR 60083 publication, where possible,
+#    i.e. Type A to Type O. `typea` to `typeo`.
+#
+# 2. Use the national designations for socket types only where necessary.
+#    It is necessary when several incompatible sockets had been grouped under
+#    one letter in TR 60083 such as it is the case in Italy, see e.g.
+#    https://electricsarchive.eu/plugs/plugs_ita 
+#
+# 3. In countries where either no one standard exists for plug types or where
+#    several plug types are official used (under the same letter designation),
+#    universal sockets may be in common use. These are specified with 
+#    `universal_`, followed by the letter designations for plugs these sockets 
+#    are compatible with.
 #
 # Sources:
 # - https://wiki.openstreetmap.org/wiki/Key:socket:*
@@ -56,7 +65,7 @@ HU: [typef, typec]
 IE: [typeg]
 IM: [typeg]
 IS: [typef, typec]
-# universal_l - aka CEI 23-50 P 17/11 - hybrid socket that accepts s11, s17
+# universal_l - aka CEI 23-50 P 17/11 or "Bipasso" - hybrid socket that accepts s11, s17
 # universal_lf - aka Schuko Duo, CEI 23-50 P 40 - hybrid socket that accepts s11, s17 and type F
 IT: [cei23_50_s_11, cei23_50_s_17, universal_l, universal_lf]
 JE: [typeg]
